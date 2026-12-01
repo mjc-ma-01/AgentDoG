@@ -612,6 +612,12 @@ p {
   overflow: hidden;
   margin-top: 28px;
 }
+.performance-overview {
+  padding-block: clamp(40px, 6vw, 60px);
+}
+.performance-overview .section-head {
+  margin-bottom: 0;
+}
 .figure-toolbar {
   display: flex;
   align-items: center;
